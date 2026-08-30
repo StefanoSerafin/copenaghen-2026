@@ -41,7 +41,7 @@ const _TAPPE = [
     nota: 'Torre-osservatorio del 1642: si sale per una rampa a spirale (niente scale) fino alla terrazza sul centro storico. Nel 2025–26 sono in corso restauri: l’osservatorio in cima potrebbe essere chiuso o limitato — controllare rundetaarn.dk.',
   },
   {
-    slug: 'copenhill', nome: 'CopenHill (Amager Bakke)', zona: 'Amager', coord: [55.6916, 12.6110],
+    slug: 'copenhill', nome: 'CopenHill (Amager Bakke)', zona: 'Amager', coord: [55.69139, 12.61306],
     sito: 'https://www.copenhill.dk/en',
     aPiedi: 'bus 2A dal centro, ~25 min', orari: 'Lun 11:00–19:00 · sab 10:00–19:00 · dom 10:00–17:00', prezzo: 'Tetto e Rooftop Bar gratis; sci/kart/arrampicata a pagamento su prenotazione', durata: '1,5–2 h col trasferimento',
     nota: 'Termovalorizzatore con pista da sci sul tetto e sentiero panoramico, firmato BIG. Si sale a piedi (o in ascensore fino al Rooftop Café) gratis. In cima, a 78 m, bar con vino, cocktail e tapas — nessuna prenotazione.',
@@ -89,7 +89,7 @@ const _TAPPE = [
     nota: 'La galleria nazionale danese: maestri europei (Mantegna, Rubens, Rembrandt), l’età dell’oro danese, Hammershøi, Matisse. Affaccia sul parco di Østre Anlæg.',
   },
   {
-    slug: 'reffen', nome: 'Reffen – Copenhagen Street Food', zona: 'Refshaleøen', coord: [55.6939, 12.6110],
+    slug: 'reffen', nome: 'Reffen – Copenhagen Street Food', zona: 'Refshaleøen', coord: [55.69267, 12.61044],
     sito: 'https://reffen.dk/',
     aPiedi: 'bus 2A o battello dal centro, ~25 min', orari: 'Stagione apr–ott, in genere 12:00–21:00 (verificare)', prezzo: 'Piatti DKK 80–150', durata: '1–2 h',
     nota: 'Street food nei container su un’ex area di cantieri navali, con vista sul porto. Cucine da mezzo mondo, birrifici, tramonto sull’acqua. Informale.',
